@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Honey yield per hive",
+    "unit": "kg",
+    "fields": [
+      {
+        "label": "Frames",
+        "default": 18.0
+      },
+      {
+        "label": "kg/frame",
+        "default": 1.6
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Winter stores needed",
+    "unit": "kg",
+    "fields": [
+      {
+        "label": "Months",
+        "default": 5.0
+      },
+      {
+        "label": "kg/month",
+        "default": 3.2
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Syrup to feed",
+    "unit": "litres",
+    "fields": [
+      {
+        "label": "Deficit (kg)",
+        "default": 8.0
+      },
+      {
+        "label": "kg per litre syrup",
+        "default": 0.8
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Hive inspection time",
+    "unit": "minutes",
+    "fields": [
+      {
+        "label": "Hives",
+        "default": 6.0
+      },
+      {
+        "label": "Minutes/hive",
+        "default": 18.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Varroa drop rate",
+    "unit": "mites/day",
+    "fields": [
+      {
+        "label": "Mites counted",
+        "default": 42.0
+      },
+      {
+        "label": "Days",
+        "default": 7.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Treatment threshold share",
+    "unit": "%",
+    "fields": [
+      {
+        "label": "Drop/day",
+        "default": 6.0
+      },
+      {
+        "label": "Threshold/day",
+        "default": 10.0
+      }
+    ],
+    "expr": "a/b*100"
+  },
+  {
+    "name": "Jars to fill",
+    "unit": "jars",
+    "fields": [
+      {
+        "label": "Honey (kg)",
+        "default": 28.0
+      },
+      {
+        "label": "Jar (g)",
+        "default": 500.0
+      }
+    ],
+    "expr": "a*1000/b"
+  },
+  {
+    "name": "Honey revenue",
+    "unit": "\u20ac",
+    "fields": [
+      {
+        "label": "Jars",
+        "default": 56.0
+      },
+      {
+        "label": "Price (\u20ac/jar)",
+        "default": 9.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Colony growth",
+    "unit": "bees",
+    "fields": [
+      {
+        "label": "Frames of brood",
+        "default": 8.0
+      },
+      {
+        "label": "Bees/frame",
+        "default": 6000.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Queen laying estimate",
+    "unit": "eggs/day",
+    "fields": [
+      {
+        "label": "Brood cells",
+        "default": 42000.0
+      },
+      {
+        "label": "Days cycle",
+        "default": 21.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Apiary spacing area",
+    "unit": "m\u00b2",
+    "fields": [
+      {
+        "label": "Hives",
+        "default": 6.0
+      },
+      {
+        "label": "m\u00b2/hive",
+        "default": 9.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Sugar cost",
+    "unit": "\u20ac",
+    "fields": [
+      {
+        "label": "Sugar (kg)",
+        "default": 25.0
+      },
+      {
+        "label": "Price (\u20ac/kg)",
+        "default": 1.1
+      }
+    ],
+    "expr": "a*b"
+  }
+]
